@@ -1,0 +1,24 @@
+body {
+    background-color: #f4f6f9;
+}
+.movie-header {
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('/api/placeholder/1200/400');
+    background-size: cover;
+    color: white;
+    padding: 100px 0;
+}
+.ticket-card {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+.price-option {
+    border: 1px solid #e0e0e0;
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 15px;
+    transition: all 0.3s ease;
+}
+.price-option:hover {
+    background-color: #f0f0f0;
+}

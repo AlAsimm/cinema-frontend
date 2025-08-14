@@ -1,0 +1,17 @@
+
+const Footer = () => {
+    return (
+        <>
+  <footer class="bg-body-tertiary text-center text-lg-start">
+
+      <div class="text-center p-3">
+        © 2025 Copyright:
+        <a class="text-body" href="">Cybercode</a>
+      </div>
+
+    </footer>
+        </>
+    )
+}
+
+export default Footer
